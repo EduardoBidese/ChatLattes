@@ -1,0 +1,47 @@
+{
+  "config": {
+    "eu": { "nome": "Ana Maria Souza", "citacao": "SOUZA, A. M." },
+    "orientacao": {
+      "instituicao": "Instituto Federal Catarinense - Rio do Sul",
+      "instituicao_busca": "Rio do Sul",
+      "curso": "Bacharel em Engenharia Mecatrônica",
+      "agencia": "(IFC) Instituto Federal Catarinense - Rio do Sul"
+    },
+    "banca": { "instituicao": "Instituto Federal Catarinense", "curso": "Engenharia Mecatrônica" },
+    "projeto": { "instituicao": "Instituto Federal Catarinense - Rio do Sul", "instituicao_busca": "Rio do Sul", "orgao": "NIT - Núcleo de Inovação Tecnológica" },
+    "anais": {
+      "evento": "10º Encontro Exemplo de Pesquisa e Extensão", "cidade": "Cidade Exemplo", "abrangencia": "regional",
+      "titulo_anais": "Anais do 10º Encontro Exemplo de Pesquisa e Extensão", "volume": 1, "fasciculo": 10
+    }
+  },
+  "itens": [
+    {
+      "tipo": "orientacao", "natureza": "ic", "titulo": "Sistema de visão para classificação de frutas", "ano": 2026,
+      "orientando": "Carlos Pereira Lima", "bolsa": true, "palavras_chave": ["Visão computacional", "Inteligência artificial"]
+    },
+    {
+      "tipo": "orientacao", "natureza": "outra", "titulo": "Estágio curricular obrigatório - Empresa Exemplo Ltda", "ano": 2025,
+      "orientando": "Beatriz Almeida Costa", "palavras_chave": ["Estágio supervisionado"]
+    },
+    {
+      "tipo": "orientacao", "natureza": "tcc", "titulo": "PROTÓTIPO DE ESTEIRA COM INSPEÇÃO AUTOMÁTICA", "ano": 2025,
+      "orientando": "Daniel Rocha"
+    },
+    {
+      "tipo": "banca", "titulo": "PROTÓTIPO DE ESTEIRA COM INSPEÇÃO AUTOMÁTICA", "ano": 2025, "candidato": "Daniel Rocha",
+      "membros": ["Fernanda Dias", "Gustavo Henrique Moreira"]
+    },
+    {
+      "tipo": "projeto", "natureza": "pesquisa", "titulo": "Classificação de frutas com visão computacional",
+      "descricao": "Projeto de iniciação científica que desenvolve um sistema de visão para classificar frutas por tamanho e defeitos.",
+      "inicio": 2025, "fim": 2026, "equipe": ["Fernanda Dias", "Carlos Pereira Lima"], "alunos_graduacao": 1,
+      "financiadores": [{ "instituicao": "Instituto Federal Catarinense - Rio do Sul", "busca": "Rio do Sul", "codigo": "232025", "natureza": "Bolsa" }]
+    },
+    {
+      "tipo": "anais", "natureza": "resumo_expandido", "titulo": "Sistema de visão para classificação de frutas: primeiros resultados", "ano": 2026,
+      "autores": ["Carlos Pereira Lima", "Ana Maria Souza", { "nome": "Isabela Torres", "citacao": "TORRES, I. S." }],
+      "link": "https://exemplo.org/anais/2026/trabalho-123", "fonte": "Anais do evento (PDF)"
+    },
+    { "tipo": "concluir_projeto", "lista": "Projetos de pesquisa", "busca": "Sensor de umidade de baixo custo", "fim": 2022 }
+  ]
+}

@@ -1,0 +1,18 @@
+# Dados pessoais: o export do Lattes tem CPF, RG e endereço. Nunca versionar.
+*.zip
+*.xml
+*.pdf
+
+# Dados de quem usa (itens, resultados, andamento, SIGAA): ficam em meu_lattes/ na pasta de trabalho
+meu_lattes/
+itens.json
+resultado.json
+lattes_atual.json
+bancas_sigaa.json
+
+# Dependências e lixo do sistema
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

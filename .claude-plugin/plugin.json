@@ -1,0 +1,14 @@
+{
+  "name": "chatlattes",
+  "displayName": "ChatLattes",
+  "version": "0.2.0",
+  "description": "Atualiza o Currículo Lattes (CNPq) pelo navegador, com o seu login: orientações, bancas, projetos e trabalhos em anais de eventos. Confere repetição e mostra o que já foi feito e o que falta.",
+  "author": {
+    "name": "Eduardo Bidese Puhl",
+    "url": "https://github.com/EduardoBidese"
+  },
+  "homepage": "https://github.com/EduardoBidese/ChatLattes",
+  "repository": "https://github.com/EduardoBidese/ChatLattes",
+  "license": "MIT",
+  "keywords": ["lattes", "cnpq", "curriculo", "professores", "sigaa", "pesquisa"]
+}

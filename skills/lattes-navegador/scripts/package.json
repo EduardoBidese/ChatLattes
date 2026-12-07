@@ -1,0 +1,9 @@
+{
+  "name": "lattes-navegador",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Atualiza o Currículo Lattes (CNPq) pelo navegador do próprio usuário: orientações, bancas, projetos e trabalhos em anais.",
+  "dependencies": {
+    "playwright-core": "^1.48.0"
+  }
+}

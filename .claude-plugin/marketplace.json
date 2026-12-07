@@ -1,0 +1,14 @@
+{
+  "name": "chatlattes",
+  "description": "ChatLattes: atualize o Currículo Lattes com a ajuda do Claude",
+  "owner": {
+    "name": "Eduardo Bidese Puhl"
+  },
+  "plugins": [
+    {
+      "name": "chatlattes",
+      "source": "./",
+      "description": "Cadastra orientações, bancas, projetos e trabalhos em anais no Lattes pelo navegador, com o seu login, e mantém o andamento do que falta."
+    }
+  ]
+}
